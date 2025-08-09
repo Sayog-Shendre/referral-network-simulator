@@ -34,5 +34,4 @@ Time complexity notes (brief)
 - Flow centrality: O(V*(V+E) + V^3) worst-case due to triple loops — acceptable per prompt (correctness > extreme perf).
 - Simulation per day: O(1) (operates on fixed-size array length 11). `simulate(days)` is O(days). `days_to_target` uses exponential + binary search requiring O(simulate) calls * log(range).
 
-Contact
-- Grant repo access to: yukuairoy@gmail.com
+
